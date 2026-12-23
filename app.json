@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "QUIZZARD by D.L",
+    "slug": "quizzard-study",
+    "scheme": "quizzard",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0f1014",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0f1014"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "study.quizzard.mobile",
+      "userInterfaceStyle": "dark"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#0f1014"
+      },
+      "package": "study.quizzard.mobile",
+      "userInterfaceStyle": "dark"
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": [
+      "expo-document-picker",
+      "expo-status-bar",
+      "expo-web-browser"
+    ]
+  }
+}

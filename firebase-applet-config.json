@@ -1,0 +1,12 @@
+{
+  "projectId": "quizzard-study",
+  "appId": "1:740872336818:web:7652db5505691381cfa0ab",
+  "apiKey": "AIzaSyBKT7wsXxsUDCfStqqfzzN8RdzWyB6lx7M",
+  "authDomain": "quizzard-study.firebaseapp.com",
+  "firestoreDatabaseId": "ai-studio-csvquizmaker-0a54ce6a-8380-4b64-a8ea-efd4056e035c",
+  "storageBucket": "quizzard-study.firebasestorage.app",
+  "messagingSenderId": "740872336818",
+  "measurementId": "",
+  "oAuthClientId": "740872336818-hfv7fsmi4s5b3johvh1b1hsk2vh670tr.apps.googleusercontent.com",
+  "recaptchaSiteKey": ""
+}
